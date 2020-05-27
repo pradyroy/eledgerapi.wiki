@@ -1,7 +1,3 @@
-#Setup your Project
-
-***
-
 ## Setting up your DataBase
 
 * You need to install Docker as we will be using a docker image of MariaDB Database.
@@ -26,4 +22,18 @@ And your Server is ready to use
 * All your java program will be inside the package `/src/main/java`
 * To connect your database (mariaDB image) to your spring application:
 1. Make a new file named `application.properties` inside the package `/src/main/resources`
-2. 
+2. In this file, add the following code: 
+> spring.jpa.hibernate.ddl-auto=update
+> spring.datasource.driver-class-name=org.mariadb.jdbc.Driver
+
+> spring.datasource.username=root
+
+> spring.datasource.url=jdbc:mariadb://127.0.0.1:3306/{YOUR_DATABASE_NAME}
+
+> spring.datasource.password={password}
+
+> spring.jpa.show-sql=true
+
+> spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MariaDB103Dialect
+
+
