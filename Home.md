@@ -33,4 +33,4 @@ This is a Maven project. The REST APIs are created using Spring Boot, Java(versi
 
 ## Testing
 
-*[Testing the application]( https://github.com/royforge/eledgerapi/wiki/BDD-Testing)
+* [Testing the application]( https://github.com/royforge/eledgerapi/wiki/BDD-Testing)
