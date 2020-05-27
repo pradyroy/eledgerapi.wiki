@@ -1,7 +1,7 @@
 # Prerequisites
 
 You are going to need :
-* Knowledge of Java
+* Knowledge of Java (version 13)
 * [Building SpringBoot Maven Project ](https://www.javatpoint.com/spring-maven-project)
 * SQL commands
 * [SpringToolSuite](https://spring.io/tools) (Eclipse based IDE used to develop spring applications)
