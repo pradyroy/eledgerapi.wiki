@@ -19,7 +19,8 @@ To use this project, simply clone the project to your local directory. To clone 
 ## Running the project
 
 * To run this project, open your [SpringToolSuite](https://spring.io/tools) IDE 
-* Open the cloned directory as a module in the IDE.
+* Open the cloned directory as a module in the IDE and its sub-modules.
+![Project Explorer](https://github.com/royforge/eledgerapi/blob/Wiki-Images/Wiki-Images/PExp.png)
 * The module contains 3 sub-modules:
    1. **Api** : It contains all the APIs for wallets and transactions. (Working on port 8080)
    2. **bddTest** : Module for testing.
