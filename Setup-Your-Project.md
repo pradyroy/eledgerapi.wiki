@@ -18,7 +18,7 @@ And your Server is ready to use
 
 ## Building your Maven Project on Spring
 
-* In the Spring Tool Suite, you can [create a new Maven Project](https://www.javatpoint.com/spring-maven-project).
+* In the Spring Tool Suite, you can either use our project by cloning it or [create a new Maven Project](https://www.javatpoint.com/spring-maven-project).
 * All your java program will be inside the package `/src/main/java`
 * To connect your database (mariaDB image) to your spring application:
 1. Make a new file named `application.properties` inside the package `/src/main/resources`
