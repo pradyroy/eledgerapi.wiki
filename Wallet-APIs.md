@@ -125,10 +125,6 @@
 
    This GET API is used to get the list of all wallets from Database.
 
-   **Request Parameter:**
-
-   String: {walletId}
-
    **Response Body:**
   > [
      {
