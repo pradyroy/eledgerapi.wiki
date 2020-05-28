@@ -1,4 +1,5 @@
-[Home](https://github.com/royforge/eledgerapi/wiki)
+## Home 
+* [Home](https://github.com/royforge/eledgerapi/wiki)
 
 ***
 
